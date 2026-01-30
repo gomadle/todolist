@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(gh:*)",
+      "Bash(winget install:*)",
+      "Bash(powershell.exe:*)",
+      "Bash(curl:*)",
+      "Bash(cmd.exe /c \"msiexec /i C:\\\\Users\\\\%USERNAME%\\\\AppData\\\\Local\\\\Temp\\\\gh_installer.msi /quiet /norestart\")",
+      "Bash(\"/c/Program Files/GitHub CLI/gh.exe\" --version)",
+      "Bash(\"/c/Program Files \\(x86\\)/GitHub CLI/gh.exe\" --version)",
+      "Bash(\"c:\\\\Users\\\\박완주\\\\Desktop\\\\gom\\\\안티그래비티\\\\todolist\\\\bin\\\\gh.exe\" --version)",
+      "Bash(\"c:\\\\Users\\\\박완주\\\\Desktop\\\\gom\\\\안티그래비티\\\\todolist\\\\bin\\\\gh.exe\" auth status)",
+      "Bash(\"c:\\\\Users\\\\박완주\\\\Desktop\\\\gom\\\\안티그래비티\\\\todolist\\\\bin\\\\gh.exe\" auth login:*)",
+      "Bash(gcloud --version:*)",
+      "Bash(gcloud auth application-default login:*)",
+      "Bash(\"/c/Users/박완주/AppData/Local/Google/Cloud SDK/google-cloud-sdk/bin/gcloud.cmd\" auth application-default login)",
+      "Bash(\"/c/Users/박완주/AppData/Local/Google/Cloud SDK/google-cloud-sdk/bin/gcloud.cmd\" config set project gen-lang-client-0742193887)",
+      "Bash(\"/c/Users/박완주/AppData/Local/Google/Cloud SDK/google-cloud-sdk/bin/gcloud.cmd\" auth application-default set-quota-project gen-lang-client-0742193887)",
+      "Bash(c:Users박완주Desktopgom안티그래비티todolistbingh.exe auth status)",
+      "Bash(\"c:/Users/박완주/Desktop/gom/안티그래비티/todolist/bin/gh.exe\" auth status)",
+      "Bash(\"c:/Users/박완주/Desktop/gom/안티그래비티/todolist/bin/gh.exe\" auth login --hostname github.com --git-protocol https --web)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
