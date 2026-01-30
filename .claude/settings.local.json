@@ -23,7 +23,22 @@
       "Bash(\"c:/Users/박완주/Desktop/gom/안티그래비티/todolist/bin/gh.exe\" auth login --hostname github.com --git-protocol https --web)",
       "Bash(git init:*)",
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(git config:*)",
+      "Bash(\"c:/Users/박완주/Desktop/gom/안티그래비티/todolist/bin/gh.exe\" repo create todolist --public --source=. --push)",
+      "Bash(\"c:/Users/박완주/Desktop/gom/안티그래비티/todolist/bin/gh.exe\" auth refresh -h github.com -s workflow)",
+      "Bash(\"c:/Users/박완주/Desktop/gom/안티그래비티/todolist/bin/gh.exe\" api repos/gomadle/todolist/pages -X POST -f build_type=workflow)",
+      "Bash(\"c:/Users/박완주/Desktop/gom/안티그래비티/todolist/bin/gh.exe\" run list --repo gomadle/todolist --limit 1)",
+      "WebFetch(domain:stitch.withgoogle.com)",
+      "Bash(gcloud auth application-default print-access-token:*)",
+      "Bash(gcloud config get:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(npx:*)",
+      "Bash(STITCH_PROJECT_ID=gen-lang-client-0742193887 npx:*)",
+      "Bash(\"C:\\\\Users\\\\박완주\\\\.stitch-mcp\\\\google-cloud-sdk\\\\bin\\\\gcloud.cmd\" config set project gen-lang-client-0742193887)",
+      "Bash(cat:*)",
+      "Bash(\"C:\\\\Users\\\\박완주\\\\.stitch-mcp\\\\google-cloud-sdk\\\\bin\\\\gcloud.cmd\" services enable stitch.googleapis.com --project=gen-lang-client-0742193887)",
+      "Bash(CLOUDSDK_CONFIG=\"/c/Users/박완주/.stitch-mcp/config\" STITCH_PROJECT_ID=\"gen-lang-client-0742193887\" timeout 5 npx:*)"
     ]
   }
 }
